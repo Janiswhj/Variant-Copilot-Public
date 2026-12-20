@@ -1,0 +1,62 @@
+Non-Commercial Research License for Original Contributions, version 1.0
+
+Copyright (c) 2026 HONGJUN WANG, to the extent of rights held in original
+contributions to this project.
+
+This is a custom source-available license, not the MIT License and not an
+OSI-approved open-source license.
+
+1. Scope
+
+These terms apply only to original code and documentation in this project for
+which HONGJUN WANG holds the necessary rights (the "Original Contributions").
+They do not license third-party code, public-domain data, trademarks, or other
+material identified in
+THIRD_PARTY_NOTICES.md. No rights in those materials are granted by this license.
+Where a file contains both original and third-party material, this grant applies
+only to the original portions. These terms do not restrict reuse of third-party
+CC0 data under its own terms.
+
+2. Permission
+
+Subject to these conditions, permission is granted without charge to use, copy,
+study, modify, and distribute the Original Contributions and modifications of
+them solely for non-commercial research and education.
+
+Non-commercial means not primarily intended for commercial advantage or monetary
+compensation. Nonprofit or academic status alone does not determine whether a
+particular use is non-commercial. Use in a paid service, commercial product, or
+commercial service is outside this permission. Commercial use requires separate
+written permission from the relevant rights holders.
+
+3. Conditions
+
+Copies and substantial portions of the Original Contributions must retain this
+license, the copyright notice, and applicable third-party notices. Modified
+versions must identify material changes and must not misrepresent the origin of
+the work. Distributions of the Original Contributions and modifications must
+retain these use restrictions and may not grant broader rights to them.
+
+The Original Contributions may not be used for clinical diagnosis, patient
+management, clinical reporting, or as a component of a clinical decision workflow.
+Research validation does not constitute authorization for these uses.
+
+Users must separately obtain any rights required for third-party components or
+data. Nothing here authorizes redistribution of the complete combined project
+where required third-party permissions are absent. No endorsement by the author,
+ClinGen, or any other organization is granted or implied.
+
+4. Warranty and liability
+
+The Original Contributions are provided as-is, without any express or implied
+warranty, including warranties of accuracy, fitness for a particular purpose,
+merchantability, or noninfringement. To the extent permitted by applicable law,
+the author is not liable for claims, damages, or other liability arising from
+their use, modification, or distribution.
+
+5. Termination
+
+Permission under this license ends if its conditions are breached. Rights
+available independently under applicable law or a third party's own license
+are unaffected. Permissions beyond this grant require a separate agreement with
+the relevant rights holders.

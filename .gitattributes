@@ -1,0 +1,3 @@
+# Retained source/resource hashes must be identical across Windows and Ubuntu.
+# Preserve existing bytes; do not normalize downloaded reference material.
+* -text

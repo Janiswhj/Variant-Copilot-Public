@@ -2,6 +2,7 @@
 
 [![Public synthetic checks](https://github.com/Janiswhj/Variant-Copilot-Public/actions/workflows/software-baseline.yml/badge.svg?branch=main)](https://github.com/Janiswhj/Variant-Copilot-Public/actions/workflows/software-baseline.yml)
 [![PyPI version](https://img.shields.io/pypi/v/variant-copilot?color=0072b2)](https://pypi.org/project/variant-copilot/)
+[![Zenodo DOI for Variant Copilot 0.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25507063.svg)](https://doi.org/10.5281/zenodo.25507063)
 [![Open synthetic trial in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Janiswhj/Variant-Copilot-Public/blob/main/notebooks/synthetic_vcf_trial.ipynb)
 
 **Classify variants offline from prepared evidence and replay each decision.**
@@ -91,6 +92,15 @@ The public package scope is the single-context prepared workflow. Other
 internal modules are retained for implementation identity. This distribution
 does not supply gene-specific profiles, external provider databases, disease
 annotation models or approval for automated screening.
+
+## Cite Variant Copilot
+
+Wang, H. (2026). *Variant Copilot* (Version 0.1.0) [Software]. Zenodo.
+[https://doi.org/10.5281/zenodo.25507063](https://doi.org/10.5281/zenodo.25507063)
+
+The DOI identifies the archived PyPI release. If you used a development
+checkout, also report the exact Git commit. See [CITATION.cff](CITATION.cff)
+for machine-readable citation details.
 
 ## Run the offline tests
 

@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "Please cite Variant Copilot as software if you use it in your research. This citation describes the PyPI release. For a development checkout, also report the Git commit used."
+message: "Please cite Variant Copilot as software if you use it in your research. This DOI identifies the PyPI release archived on Zenodo. For a development checkout, also report the Git commit used."
 type: software
 title: "Variant Copilot"
 authors:
@@ -7,6 +7,7 @@ authors:
     given-names: Hongjun
     orcid: "https://orcid.org/0000-0002-9702-3000"
 version: "0.1.0"
+doi: "10.5281/zenodo.25507063"
 date-released: "2026-12-04"
 url: "https://pypi.org/project/variant-copilot/0.1.0/"
 repository-code: "https://github.com/Janiswhj/Variant-Copilot-Public"

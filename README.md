@@ -1,14 +1,42 @@
 # Variant Copilot
 
-Run an offline, prepared-evidence workflow and replay each decision from SQLite.
-The installed command keeps a disposition for every input, including rejected
-rows and records that need review.
-
+[![Public synthetic checks](https://github.com/Janiswhj/Variant-Copilot-Public/actions/workflows/software-baseline.yml/badge.svg?branch=main)](https://github.com/Janiswhj/Variant-Copilot-Public/actions/workflows/software-baseline.yml)
+[![PyPI version](https://img.shields.io/pypi/v/variant-copilot?color=0072b2)](https://pypi.org/project/variant-copilot/)
 [![Open synthetic trial in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Janiswhj/Variant-Copilot-Public/blob/main/notebooks/synthetic_vcf_trial.ipynb)
+
+**Classify variants offline from prepared evidence and replay each decision.**
+Variant Copilot applies the ACMG/AMP 2015 Table 5 combining rules in Python
+and stores the evidence trail in a local SQLite database.
 
 **For non-commercial research and education only.** Clinical diagnosis, reporting
 and patient management are excluded. Read the [license](LICENSE) and
 [third-party notices](THIRD_PARTY_NOTICES.md) before use.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["Prepared evidence<br/>CSV · TSV · VCF · SQLite"] --> B["Check inputs and QC<br/>Apply rules when eligible"]
+    B --> F["Classified"]
+    B --> E["Review required"]
+    B --> D["Rejected"]
+    F --> G[("SQLite<br/>audit and replay")]
+    E --> G
+    D --> G
+    classDef result fill:#dcfce7,stroke:#15803d,color:#14532d
+    classDef review fill:#fef3c7,stroke:#b45309,color:#78350f
+    classDef reject fill:#f1f5f9,stroke:#64748b,color:#1e293b
+    class F result
+    class E review
+    class D reject
+```
+
+- **Keep evidence linked.** Map prepared records to the correct sample,
+  allele and analysis context, including multiallelic VCF records.
+- **Account for every input.** Inspect review and rejection reasons alongside
+  classifications. A criterion marked `NOT_EVALUATED` stays distinct from `NOT_MET`.
+- **Replay a run.** Use the workflow ID, retained database and matching code
+  to check whether the stored decisions reproduce.
 
 ## Try it with synthetic data
 

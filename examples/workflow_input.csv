@@ -1,0 +1,5 @@
+patient_id,genome_build,chromosome,position,ref_allele,alt_allele,evidence,weights
+SYNTHETIC_A,GRCh38,chr1,123,A,G,PS1=MET|PS2=MET|PM2=.|BS1=0,PS1=Strong|PS2=Strong
+SYNTHETIC_B,GRCh38,chr1,123,A,G,PS1=MET|PS2=MET|PM2=.|BS1=0,PS1=Strong|PS2=Strong
+SYNTHETIC_C,GRCh38,chr1,0,A,G,PS1=MET|PS2=MET|PM2=.|BS1=0,PS1=Strong|PS2=Strong
+SYNTHETIC_D,GRCh38,chr1,123,A,G,PS1=MET|PS2=MET|PM2=.|BS1=0,PS1=Strong|PS2=Strong

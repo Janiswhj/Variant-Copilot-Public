@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##source=synthetic-example-v1
+##INFO=<ID=ACMG_EVIDENCE,Number=A,Type=String,Description="Project contract: pipe-separated ACMG CODE=MET/NOT_MET/NOT_EVALUATED for each ALT">
+##INFO=<ID=ACMG_WEIGHTS,Number=A,Type=String,Description="Project contract: pipe-separated CODE=strength for each ALT; spaces encoded as underscores">
+##INFO=<ID=GENE,Number=1,Type=String,Description="Supplied gene symbol">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SYNTHETIC_001
+1	123	.	A	G	60	PASS	GENE=EXAMPLE;ACMG_EVIDENCE=PVS1=MET|PM2=MET;ACMG_WEIGHTS=PM2=Supporting	GT	0/1
+1	456	.	C	T	60	PASS	GENE=EXAMPLE;ACMG_EVIDENCE=BA1=MET|PS3=NOT_EVALUATED	GT	0/1

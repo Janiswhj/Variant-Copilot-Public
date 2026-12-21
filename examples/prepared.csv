@@ -1,0 +1,3 @@
+patient_id,genome_build,chromosome,position,ref_allele,alt_allele,gene_symbol,evidence,weights
+SYNTHETIC_001,GRCh38,1,123,A,G,EXAMPLE,PVS1=MET|PM2=MET,PM2=Supporting
+SYNTHETIC_001,GRCh38,1,456,C,T,EXAMPLE,BA1=MET|PS3=NOT_EVALUATED,

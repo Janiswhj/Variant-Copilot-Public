@@ -1,0 +1,9 @@
+{
+  "version": "prepared-input-v1",
+  "upstream_version": "synthetic-example-v1",
+  "genome_build_value": "GRCh38",
+  "vcf_scope": "INFO",
+  "vcf_evidence": "ACMG_EVIDENCE",
+  "vcf_weights": "ACMG_WEIGHTS",
+  "lookup_providers": ""
+}

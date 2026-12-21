@@ -1,0 +1,4 @@
+# Published PyPI sdist digest for the existing runtime dependency.
+PyVCF3==1.0.3 --hash=sha256:4b16d71c8b97010487e2c939fb4d5707b7bbfa4e2b313df9dba3e372c5ba031d
+# PyVCF3 declares setuptools; Python 3.12 does not preinstall it.
+setuptools==75.3.2 --hash=sha256:90ab613b6583fc02d5369cbca13ea26ea0e182d1df2d943ee9cbe81d4c61add9

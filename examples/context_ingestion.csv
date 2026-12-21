@@ -1,0 +1,2 @@
+patient_id,genome_build,chromosome,position,ref_allele,alt_allele,evidence,weights
+SYNTHETIC_001,GRCh38,chr1,123,A,G,PS1=MET|PM2=.|BS1=0,PS1=Strong

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==75.3.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+readme = "README.md"
+name = "variant-copilot"
+version = "0.1.0.dev0"
+description = "Offline prepared-evidence workflows for non-commercial research"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+vcf = ["PyVCF3==1.0.3"]
+
+[project.scripts]
+variant-copilot = "variant_copilot_cli:main"
+
+[tool.setuptools]
+py-modules = ["variant_copilot_cli", "acmg_io", "acmg_sources"]
+include-package-data = false
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.packages.find]
+include = ["full_acmg_engine", "full_acmg_engine.*"]
+namespaces = false
+
+[tool.setuptools.data-files]
+"share/variant-copilot/examples" = ["examples/workflow_input.csv", "examples/workflow_request.json"]

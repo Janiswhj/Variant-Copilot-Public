@@ -1,0 +1,19 @@
+{
+  "line:2": {
+    "assay_id": "synthetic-assay",
+    "family_id": "synthetic-family",
+    "genotype": "0/1",
+    "contexts": [
+      {
+        "gene": "SYNTHETIC_GENE",
+        "transcript": "SYNTHETIC_TX",
+        "transcript_version": "1",
+        "disease": "SYNTHETIC_DISEASE",
+        "inheritance": "AD",
+        "mechanism": "LOF",
+        "scope_id": "SYNTHETIC_001",
+        "scope_kind": "case"
+      }
+    ]
+  }
+}

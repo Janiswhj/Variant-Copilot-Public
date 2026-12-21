@@ -1,0 +1,55 @@
+{
+  "input_path": "workflow_input.csv",
+  "ingestion": {
+    "reference": {"assembly": "GRCh38", "accession": "synthetic-only-no-real-fasta", "fasta_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+    "mapping_version": "synthetic-workflow-v1",
+    "representation_policy": "prepared-no-normalization-v1",
+    "context_by_locator": {
+      "line:2": {"assay_id": "synthetic-assay", "genotype": "0/1", "contexts": [{"gene": "GENE", "transcript": "TX", "transcript_version": "1", "disease": "SYNTHETIC_DISEASE", "inheritance": "AD", "mechanism": "LOF", "scope_id": "SYNTHETIC_A", "scope_kind": "case"}]},
+      "line:3": {"assay_id": "synthetic-assay", "genotype": "0/1", "contexts": [{"gene": "GENE", "transcript": "TX", "transcript_version": "1", "disease": "SYNTHETIC_DISEASE", "inheritance": "AD", "mechanism": "LOF", "scope_id": "SYNTHETIC_B", "scope_kind": "case"}]},
+      "line:4": {"assay_id": "synthetic-assay", "genotype": "0/1", "contexts": [{"gene": "GENE", "transcript": "TX", "transcript_version": "1", "disease": "SYNTHETIC_DISEASE", "inheritance": "AD", "mechanism": "LOF", "scope_id": "SYNTHETIC_C", "scope_kind": "case"}]},
+      "line:5": {"assay_id": "synthetic-assay", "genotype": "0/1", "contexts": [{"gene": "GENE", "transcript": "TX", "transcript_version": "1", "disease": "SYNTHETIC_DISEASE", "inheritance": "AD", "mechanism": "LOF", "scope_id": "SYNTHETIC_D", "scope_kind": "case"}]}
+    }
+  },
+  "config": {
+    "schema_version": "foundation-config-v1",
+    "reference": {"assembly": "GRCh38", "accession": "synthetic-only-no-real-fasta", "fasta_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+    "selected_policies": [{"policy_id": "synthetic-prepared", "version": "1"}],
+    "combiner": {"policy_id": "local-table5", "version": "ACMG-AMP-2015/table-5/project-implementation-v1"}
+  },
+  "profiles": [{
+    "ref": {"policy_id": "synthetic-prepared", "version": "1"},
+    "level": "GENERAL",
+    "strengths": {"PS1": ["STRONG"], "PS2": ["STRONG"], "PM2": ["MODERATE"], "BS1": ["STRONG"]},
+    "source_ids": ["synthetic-test-policy-not-scientific-authorization"]
+  }],
+  "qc_profile": {
+    "profile_name": "synthetic-qc", "version": "1",
+    "reference": {"assembly": "GRCh38", "accession": "synthetic-only-no-real-fasta", "fasta_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+    "allowed_assays": ["synthetic-assay"], "allowed_contigs": ["chr1"], "expected_ploidy": 2,
+    "min_depth": 10, "min_genotype_quality": 20, "require_pass_filter": true,
+    "provenance": {"purpose": "synthetic acceptance fixture, not a scientific QC profile"}
+  },
+  "rows": {
+    "line:2": {
+      "qc": {"alternate_count": 1, "callable_locus": true, "depth": 30, "genotype_quality": 60, "filter_pass": true},
+      "fact_groups": {"PS1": "synthetic-independent-fact-1", "PS2": "synthetic-independent-fact-2"},
+      "decisions": {
+        "PS1": {"approve": true, "reviewer_id": "synthetic-reviewer", "rationale": "Fixture-only approval of synthetic fact 1"},
+        "PS2": {"approve": true, "reviewer_id": "synthetic-reviewer", "rationale": "Fixture-only approval of synthetic fact 2"}
+      }
+    },
+    "line:3": {
+      "qc": {"alternate_count": 1, "callable_locus": true, "depth": 30, "genotype_quality": 60, "filter_pass": true},
+      "fact_groups": {"PS1": "synthetic-independent-fact-1", "PS2": "synthetic-independent-fact-2"}
+    },
+    "line:5": {
+      "qc": {"alternate_count": 1, "callable_locus": true, "depth": 1, "genotype_quality": 60, "filter_pass": true},
+      "fact_groups": {"PS1": "synthetic-independent-fact-1", "PS2": "synthetic-independent-fact-2"},
+      "decisions": {
+        "PS1": {"approve": true, "reviewer_id": "synthetic-reviewer", "rationale": "Fixture-only approval cannot override failed QC"},
+        "PS2": {"approve": true, "reviewer_id": "synthetic-reviewer", "rationale": "Fixture-only approval cannot override failed QC"}
+      }
+    }
+  }
+}

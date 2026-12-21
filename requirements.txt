@@ -1,0 +1,2 @@
+# Optional for prepared VCF/VCF.gz input; CSV, SQLite, and HTTP use the stdlib.
+PyVCF3==1.0.3

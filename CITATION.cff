@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: "Please cite Variant Copilot as software if you use it in your research. This citation describes the PyPI release. For a development checkout, also report the Git commit used."
+type: software
+title: "Variant Copilot"
+authors:
+  - family-names: Wang
+    given-names: Hongjun
+    orcid: "https://orcid.org/0000-0002-9702-3000"
+version: "0.1.0"
+date-released: "2026-12-04"
+url: "https://pypi.org/project/variant-copilot/0.1.0/"
+repository-code: "https://github.com/Janiswhj/Variant-Copilot-Public"
+license-url: "https://github.com/Janiswhj/Variant-Copilot-Public/blob/main/LICENSE"
+abstract: >-
+  Variant Copilot applies the ACMG/AMP 2015 Table 5 combining rules to
+  prepared variant evidence offline. It records input dispositions and
+  decision history in SQLite for review and replay. Use is limited to
+  non-commercial research and education.
+keywords:
+  - variant classification
+  - ACMG/AMP
+  - bioinformatics
+  - reproducibility
